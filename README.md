@@ -11,7 +11,7 @@ I'm looking for a **Junior DevOps or Python Developer role**, either remote or h
 | --- | --- |
 | [Azure infrastructure with Terraform](https://github.com/a-elef93/terraform-azure-lab) | Infrastructure as code for an Azure Linux VM and networking, with remote state in Azure Storage. |
 | [Kubernetes lab](https://github.com/a-elef93/kubernetes-lab) | Local kind deployments, service discovery, configuration, health probes, resource limits, and Redis persistent storage. |
-| [Monitoring lab](https://github.com/a-elef93/monitoring-lab) | Prometheus, Grafana, and Node Exporter with Docker Compose; CPU load testing, disk capacity investigation, and a tested exporter failure/recovery alert. |
+| [API Monitor](https://github.com/a-elef93/api-monitor) | Containerized Flask API with Prometheus, Grafana, downtime alerting, incident recovery, and GitHub Actions CI with automated tests and Docker builds. |
 | [Todo API](https://github.com/a-elef93/todo-api) | Flask and PostgreSQL with Docker, GitHub Actions tests and smoke checks, and container image publishing to GHCR. |
 | [Notes API](https://github.com/a-elef93/notes-api) | A Flask REST API backed by Redis, with Docker Compose and persistent storage. |
 
